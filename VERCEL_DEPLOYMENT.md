@@ -3,8 +3,8 @@
 ## 部署信息
 - **部署时间**: 2025年1月10日
 - **部署状态**: ✅ 成功
-- **部署链接**: https://traetest12344hgt-ow07nhpzu-jin-sjhs-projects.vercel.app
-- **检查链接**: https://vercel.com/jin-sjhs-projects/trae_test1234_4hgt/HiZSAwzDzDDtYCv2Z8JSyNSmF2Dz
+- **部署链接**: https://<your-project>.vercel.app
+- **检查链接**: https://vercel.com/<your-team>/<your-project>/<deployment-id>
 
 ## 项目配置
 - **项目名称**: fashion-ecommerce
